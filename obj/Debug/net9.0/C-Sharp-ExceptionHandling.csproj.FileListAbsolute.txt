@@ -1,0 +1,14 @@
+F:\C-Sharp-ExceptionHandling\bin\Debug\net9.0\C-Sharp-ExceptionHandling.exe
+F:\C-Sharp-ExceptionHandling\bin\Debug\net9.0\C-Sharp-ExceptionHandling.deps.json
+F:\C-Sharp-ExceptionHandling\bin\Debug\net9.0\C-Sharp-ExceptionHandling.runtimeconfig.json
+F:\C-Sharp-ExceptionHandling\bin\Debug\net9.0\C-Sharp-ExceptionHandling.dll
+F:\C-Sharp-ExceptionHandling\bin\Debug\net9.0\C-Sharp-ExceptionHandling.pdb
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.AssemblyInfoInputs.cache
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.AssemblyInfo.cs
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.csproj.CoreCompileInputs.cache
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.dll
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\refint\C-Sharp-ExceptionHandling.dll
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.pdb
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\C-Sharp-ExceptionHandling.genruntimeconfig.cache
+F:\C-Sharp-ExceptionHandling\obj\Debug\net9.0\ref\C-Sharp-ExceptionHandling.dll
